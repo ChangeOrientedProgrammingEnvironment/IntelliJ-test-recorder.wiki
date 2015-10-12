@@ -1,0 +1,1 @@
+# This is a script to use for integration testing
