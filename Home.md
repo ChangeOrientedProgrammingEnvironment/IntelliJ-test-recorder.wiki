@@ -1,3 +1,3 @@
 Welcome to the IntelliJ-test-recorder wiki!
 
-[[Testing Script|WikiLink]]
+[[Testing Scripts|Testing Script]]
