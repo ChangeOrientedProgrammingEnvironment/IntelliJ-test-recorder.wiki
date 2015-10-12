@@ -26,8 +26,8 @@ Apply functionality:
 Test button:
 - Set a valid URL. Press "Test". Result: popup "Connection Successful" with the status code. Right now it is successful any time the connection could be established, regardless of the status code.
 - Set an URL containing a closed port. Press "Test". Result: popup "Connection failure".
-- Set an URL containing as port a large number. Press "Test". Result: TODO.
-- Set as URL "http://". Press "Test". Result: TODO.
+- Set an URL containing as port a large number. Press "Test". Result: "Invalid URL".
+- Set as URL "http://". Press "Test". Result: Result: "Invalid URL".
 - Set as URL a stream of alphanumeric characters. Press "Test". Result: "Connection failure".
 
 ## Async REST submission
